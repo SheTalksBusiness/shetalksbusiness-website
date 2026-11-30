@@ -49,7 +49,6 @@ Show what the system does in real life (a salon, an interior designer, a builder
 ## Topic bank
 - Find where your business leaks customers: a 10-minute self-audit with AI
 - Get more Google reviews on autopilot (and reply to them with AI)
-- Follow up on every quote without remembering to
 - An AI assistant that answers questions and books appointments on your website
 - Win back past clients with one automated message
 - Cut no-shows with smart reminders
