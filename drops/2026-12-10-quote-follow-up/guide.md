@@ -51,4 +51,4 @@ Stretch the timing for big projects, shorten it for quick bookings.
 
 ## Delivery email
 Subject: Your quote follow-up kit is here
-Body: Hi {first name}, here's the kit I promised: a follow-up rhythm you can copy, 9 messages for builders, interior designers and salons, and a one-page setup checklist. [Button: Download the kit]. Next week: an AI assistant that answers questions and books appointments on your website. Lynn
+Body: Hi {first name}, here's the kit I promised: a follow-up rhythm you can copy, 9 messages for builders, interior designers and salons, and a one-page setup checklist. [Button: Download the kit]. Next week: how I built my own invoice generator with AI, and how you can too. Lynn

@@ -62,7 +62,7 @@ Link: https://shetalksbusiness.co/newsletter/quote-follow-up#guide
 
 Your turn: open your sent folder and count the quotes from the last two months that never got a reply. Send message 3 to the oldest one today, then hit reply and tell me what happened.
 
-Next week: an AI assistant that answers questions and books appointments on your website.
+Next week: how I built my own invoice generator with AI, and how you can too.
 
 Lynn
 
