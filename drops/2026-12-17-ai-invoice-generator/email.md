@@ -58,7 +58,6 @@ Link: https://shetalksbusiness.co/newsletter/ai-invoice-generator
 
 This isn't really about invoices. It's about the small admin you do the same way every month. Your turn: pick one of those tasks, then hit reply and tell me what it is. I'll tell you whether I'd build a tool for it, and how.
 
-Next week: an AI assistant that answers questions and books appointments on your website.
 
 Lynn
 

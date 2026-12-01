@@ -93,6 +93,5 @@ If you run a premium brand, the follow-up is part of the experience. Send it fro
 
 This week, open your sent folder and count the quotes from the last two months that never got a reply. Pick the oldest one and send message 3 today. Then hit reply and tell me what happened. I read every email.
 
-Next week: how I built my own invoice generator with AI, and how you can too.
 
 Rather have this built for you? [Tell me about your business](/contact#top).

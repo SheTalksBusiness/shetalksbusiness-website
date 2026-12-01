@@ -168,6 +168,7 @@ def post_page(p, head, tail, others):
     </div>
     {box}
     {reel_links(p)}
+    <p style="margin: 48px 0 0; font-size: 15px;"><a href="/newsletter/#issues" style="{EYEBROW} color: #242424; text-decoration: none;">← Go back to all newsletters</a></p>
   </div>
 </section>
 </article>
@@ -188,14 +189,14 @@ def post_page(p, head, tail, others):
 
 def newsletter_page(posts, head, tail):
     h = set_meta(head, 'The Resource Room: Free Weekly AI Marketing Newsletter | She Talks Business',
-                 'One AI system for marketing and sales every week, explained step by step, with the prompts to copy and a free guide. Join 20,000+ business owners and marketers.',
+                 'One AI system for marketing and sales every week, explained step by step, with the prompts to copy and the exact steps. Join 20,000+ business owners and marketers.',
                  '/newsletter/')
     cards = '\n'.join(card(p) for p in posts) or (
         '<p style="margin: 0; font-size: 18px; color: #242424b3;">The first issue is on its way. Sign up above so you don\'t miss it.</p>')
     items = [
         ('01', 'One system, step by step', 'Every week I take one AI system for marketing or sales and show you exactly how it works, from the first prompt to the finished setup.'),
         ('02', 'Prompts to copy', 'No theory. The exact prompts I use for clients, ready to paste into ChatGPT or Claude.'),
-        ('03', 'Free guides', 'Checklists, prompt packs and templates that go with the issue, free for readers.'),
+        ('03', 'Real examples', 'Each system shown working in a real kind of business: a salon, an interior designer, a builder. Everything you need is in the issue itself.'),
     ]
     what = ''.join(f'''<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid #242424;">
         <p style="margin: 0; font-family: 'Editors Note', Georgia, serif; font-style: italic; font-weight: 300; font-size: 28px; color: #7a715f;">{n}</p>
@@ -287,7 +288,8 @@ def main():
     if '<!--POSTS:START-->' not in s:
         s = s.replace('</urlset>', '  <!--POSTS:START--><!--POSTS:END-->\n</urlset>')
     urls = ''.join(f'\n  <url><loc>{DOMAIN}/newsletter/{p["slug"]}</loc><lastmod>{p["date"]}</lastmod><priority>0.7</priority></url>' for p in posts)
-    if f'{DOMAIN}/newsletter/<' not in s:
+    outside = re.sub(r'<!--POSTS:START-->.*?<!--POSTS:END-->', '', s, flags=re.S)
+    if f'{DOMAIN}/newsletter/<' not in outside:
         urls = f'\n  <url><loc>{DOMAIN}/newsletter/</loc><lastmod>{datetime.date.today()}</lastmod><priority>0.9</priority></url>' + urls
     s = replace_between(s, '<!--POSTS:START-->', '<!--POSTS:END-->', urls + '\n  ')
     open(sm, 'w').write(s)

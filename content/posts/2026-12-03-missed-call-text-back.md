@@ -93,6 +93,5 @@ If you run a premium brand, the message is part of the experience. Write it the 
 
 This week, ring your own business number from another phone and don't answer it. What happens? If the answer is "nothing", write your first text-back message using the template above. Then hit reply and send it to me. I'll tell you what I'd change. I read every email.
 
-Next week: how to follow up on every quote without having to remember to.
 
 Rather have this built for you? [Tell me about your business](/contact#top).

@@ -5,14 +5,6 @@ date: 2026-11-19
 issue: 1
 description: Most AI images look generic because the prompt is in the wrong order. Here is the exact build order I use, with prompts to copy.
 dek: Most AI images look generic because the prompt is written in the wrong order. Here is the exact build order I use for every image, in any tool, with prompts you can copy.
-guide_title: The Sought After Studio Prompt Method
-guide_segment: sas-prompt-guide
-guide_pitch: The full method as a one-page cheat sheet, plus a copy-paste version you can save as a Claude skill or ChatGPT instructions so every prompt follows it automatically.
-guide_points:
-  - The 10-step build order on one page
-  - The "instead of, write" language swaps
-  - How to fix one thing without breaking the rest
-  - A brief template to fill in before you prompt
 reel_instagram:
 reel_tiktok:
 status: published
@@ -50,8 +42,6 @@ A ceramic mug on a wooden table. The mug in the foreground right, a linen napkin
 
 Swap the subject for your own product and keep the rest. You'll see the difference straight away.
 
-<!--guide-->
-
 ## Three rules that make it work
 
 ### Name exact values, not feelings
@@ -79,4 +69,3 @@ Change only the mug colour to deep forest green with a matte finish. Keep the ca
 
 Take one product photo you need this week. Write the prompt in this order, run it once, then use the fix prompt to change a single detail. Hit reply and tell me which step made the biggest difference. I read every email.
 
-Next week: how to make AI write captions that actually sound like you.

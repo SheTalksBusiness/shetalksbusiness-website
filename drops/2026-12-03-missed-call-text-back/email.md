@@ -48,7 +48,6 @@ Link: https://shetalksbusiness.co/newsletter/missed-call-text-back
 
 Your turn: ring your own business number from another phone and don't answer it. What happens? If the answer is "nothing", write your first text-back message and hit reply to send it to me. I'll tell you what I'd change.
 
-Next week: how to follow up on every quote without having to remember to.
 
 Lynn
 

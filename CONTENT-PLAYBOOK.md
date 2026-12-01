@@ -27,10 +27,9 @@ Show what the system does in real life (a salon, an interior designer, a builder
    - The method, as numbered steps
    - At least one fenced prompt block (```Copy prompt) that readers can copy
    - "Your turn" with one small task and "hit reply"
-   - One line teasing next week
    - Put all the useful detail (messages, prompts, checklists) in the article itself. Don't promise a download or kit. The site adds a P.S. newsletter sign-up at the end of every article automatically.
    Front matter fields: title, slug, date, issue, description (max 155 chars), dek, reel_instagram, reel_tiktok, status.
-4. **Email.** `drops/<date>-<slug>/email.md`: 3 subject lines, preview text, then Flodesk blocks (text, prompt box, button to the post, sign-off "Lynn", P.S. with reel links).
+4. **Email.** `drops/<date>-<slug>/email.md`: 3 subject lines, preview text, then Flodesk blocks (text, prompt box, button to the post, sign-off "Lynn", P.S. with reel links). No "next week" teaser, in the email or the article: the topic changes week to week.
 5. **Reel.** `reel-script.md`: 30 to 45 s, hook in the first 3 s, a table of time / on screen / you say / text on screen, a shot list, 3 alternative hooks. The CTA is always "Comment KEYWORD".
 6. **Captions.** `captions.md`: Instagram caption (hook, value list, comment CTA, save CTA, 5 to 8 hashtags), TikTok caption (short), and the DM reply with the link to `/newsletter/<slug>` (the comment CTA offers the full how-to, not a free kit).
 7. **Guide.** Paused for now: don't write `guide.md`.

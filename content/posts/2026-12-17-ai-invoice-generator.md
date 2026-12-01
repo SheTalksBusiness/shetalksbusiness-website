@@ -1,13 +1,13 @@
 ---
 title: "I built my own invoice generator with AI (and you can too)"
 slug: ai-invoice-generator
-date: 2026-12-17
+date: 2026-12-01
 issue: 5
 description: I asked Claude to build me a private invoice tool that numbers, saves and downloads my invoices. Here is exactly how to get one for your business.
 dek: Invoicing was the one bit of admin I never got efficient at. So I asked Claude to build me a private, branded invoice generator that remembers my invoice numbers and gives me a finished PDF. It took about ten minutes. Here is how to get your own, and the exact prompt to use.
 reel_instagram:
 reel_tiktok:
-status: draft
+status: published
 ---
 For years, invoicing was the one part of running my business I never got efficient at.
 
@@ -107,6 +107,5 @@ This isn't really about invoices. It's about the small, recurring admin that qui
 
 This week, pick one admin task you do the same way every month. Write down what goes in and what should come out. Then hit reply and tell me what it is. I'll tell you whether I'd build a tool for it, and how. I read every email.
 
-Next week: an AI assistant that answers questions and books appointments on your website.
 
 Rather have this built for you? [Tell me about your business](/contact#top).
