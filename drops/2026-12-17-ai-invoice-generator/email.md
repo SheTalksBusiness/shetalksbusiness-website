@@ -56,15 +56,6 @@ Link: https://shetalksbusiness.co/newsletter/ai-invoice-generator
 
 ## Block 5: Text
 
-I also made a free kit: the full prompt, a checklist of what to have ready, what every UK invoice must include, and a 5-minute test so your tool is right before your first real invoice.
-
-## Block 6: Button
-
-Label: Get the free invoice tool kit
-Link: https://shetalksbusiness.co/newsletter/ai-invoice-generator#guide
-
-## Block 7: Text
-
 This isn't really about invoices. It's about the small admin you do the same way every month. Your turn: pick one of those tasks, then hit reply and tell me what it is. I'll tell you whether I'd build a tool for it, and how.
 
 Next week: an AI assistant that answers questions and books appointments on your website.

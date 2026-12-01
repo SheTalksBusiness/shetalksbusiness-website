@@ -5,14 +5,6 @@ date: 2026-12-10
 issue: 4
 description: Most quotes aren't lost to a competitor. They're lost to silence. Here is how to set up quote follow-ups that send themselves, with the messages I use.
 dek: You send the quote, the client says "lovely, we'll have a think", and then nothing. Not because they said no, but because nobody followed up. Here is how to set up quote follow-ups that go out on their own, and the three messages I'd send.
-guide_title: The quote follow-up kit
-guide_segment: quote-follow-up-kit
-guide_pitch: A ready-made follow-up rhythm and 9 copy-and-paste messages for builders, interior designers and salons, so every quote gets chased without you lifting a finger.
-guide_points:
-  - A simple 3-message follow-up rhythm you can copy
-  - 9 messages for builders, interior designers and salons
-  - How to set it up in your quoting tool, or with just your email
-  - The "closing the loop" message that gets the most replies
 reel_instagram:
 reel_tiktok:
 status: draft
@@ -62,8 +54,6 @@ Hi [name], I finished a [similar project] last week and thought of yours, here's
 MESSAGE 3 (about 21 days after the quote):
 Hi [name], I don't want to keep filling your inbox, so this is my last nudge about [project]. If now isn't the right time, no problem at all. Just reply "later" and I'll check in again in a few months. [Your name]
 ```
-
-<!--guide-->
 
 The third one is my favourite. Giving people an easy way to say "not now" often gets a reply when nothing else has, and "later" is a much better answer than silence.
 

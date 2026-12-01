@@ -46,19 +46,10 @@ Hi [name], I don't want to keep filling your inbox, so this is my last nudge abo
 
 ## Block 4: Button
 
-Label: Read the full issue (and get the AI prompt)
+Label: Read the full issue
 Link: https://shetalksbusiness.co/newsletter/quote-follow-up
 
 ## Block 5: Text
-
-I also made a free kit: a follow-up rhythm you can copy, 9 messages for builders, interior designers and salons, and a one-page setup checklist, whether you use quoting software or just your email.
-
-## Block 6: Button
-
-Label: Get the free quote follow-up kit
-Link: https://shetalksbusiness.co/newsletter/quote-follow-up#guide
-
-## Block 7: Text
 
 Your turn: open your sent folder and count the quotes from the last two months that never got a reply. Send message 3 to the oldest one today, then hit reply and tell me what happened.
 

@@ -1,15 +1,15 @@
 # She Talks Business: weekly content playbook
 
 This is the instruction file for the weekly content agent (and for Lynn). Every week one topic becomes:
-a blog post on the site, a Flodesk newsletter, a reel script for Instagram and TikTok, captions, and a free guide.
-**Every piece has two jobs: get people to sign up for the newsletter or the free guide, and show that Lynn knows AI for marketing and sales so business owners hire her.**
+a blog post on the site, a Flodesk newsletter, a reel script for Instagram and TikTok, and captions. There is no separate free guide for now: everything goes in the article itself.
+**Every piece has two jobs: get people to sign up for the newsletter (The Resource Room), and show that Lynn knows AI for marketing and sales so business owners hire her.**
 
 ## Who we write for
 Owners and marketers of service businesses and (luxury) brands: beauty, hair & skin, interior design, real estate, home services & construction, hospitality. Busy, not technical, care about more clients and less admin. Not developers.
 
 ## Positioning
 Lynn builds AI systems that fix where a business leaks customers: websites that book, online booking and AI assistants, missed-call text-back, automatic follow-up, review requests, marketing automation. Each issue teaches one of these systems (or one part of it) so readers can try it themselves.
-End every article and reel script with a soft line that she builds this for businesses ("Rather have this built for you? Tell me about your business: shetalksbusiness.co/contact"). One line only; the main CTA stays the free guide.
+End every article and reel script with a soft line that she builds this for businesses ("Rather have this built for you? Tell me about your business: shetalksbusiness.co/contact"). One line only; the main CTA stays the newsletter.
 Show what the system does in real life (a salon, an interior designer, a builder), not abstract theory. Never invent statistics or client results; if a number is useful, find a real source and cite it in sources.md, or leave it out.
 
 ## Voice
@@ -26,25 +26,24 @@ Show what the system does in real life (a salon, an interior designer, a builder
    - Problem in 2 to 3 short paragraphs
    - The method, as numbered steps
    - At least one fenced prompt block (```Copy prompt) that readers can copy
-   - `<!--guide-->` on its own line after the first prompt (the free guide box appears there)
    - "Your turn" with one small task and "hit reply"
    - One line teasing next week
-   Front matter fields: title, slug, date, issue, description (max 155 chars), dek, guide_title, guide_segment, guide_pitch, guide_points (3 to 4), reel_instagram, reel_tiktok, status.
-4. **Email.** `drops/<date>-<slug>/email.md`: 3 subject lines, preview text, then Flodesk blocks (text, prompt box, button to the post, button to the guide `#guide`, sign-off "Lynn", P.S. with reel links).
+   - Put all the useful detail (messages, prompts, checklists) in the article itself. Don't promise a download or kit. The site adds a P.S. newsletter sign-up at the end of every article automatically.
+   Front matter fields: title, slug, date, issue, description (max 155 chars), dek, reel_instagram, reel_tiktok, status.
+4. **Email.** `drops/<date>-<slug>/email.md`: 3 subject lines, preview text, then Flodesk blocks (text, prompt box, button to the post, sign-off "Lynn", P.S. with reel links).
 5. **Reel.** `reel-script.md`: 30 to 45 s, hook in the first 3 s, a table of time / on screen / you say / text on screen, a shot list, 3 alternative hooks. The CTA is always "Comment KEYWORD".
-6. **Captions.** `captions.md`: Instagram caption (hook, value list, comment CTA, save CTA, 5 to 8 hashtags), TikTok caption (short), and the DM reply with the link to `/newsletter/<slug>#guide`.
-7. **Guide.** `guide.md`: 1 to 2 page cheat sheet content, the Flodesk segment name (kebab-case), and the delivery email. Reuse an existing guide if the topic fits.
+6. **Captions.** `captions.md`: Instagram caption (hook, value list, comment CTA, save CTA, 5 to 8 hashtags), TikTok caption (short), and the DM reply with the link to `/newsletter/<slug>` (the comment CTA offers the full how-to, not a free kit).
+7. **Guide.** Paused for now: don't write `guide.md`.
 8. **Build check.** Run `python3 tools/build.py` and make sure it finishes without errors.
 9. **Update the dashboard.** With ArtifactData on the Content Studio URL: set the idea you used to `status: "drafted"` (pin `if_version` from your read), and `set` a document in `issues` with id = slug: `{issue, title, date, status: "draft", keyword, preview: "https://shetalksbusiness.co/preview/<slug>", live: "", drop: <GitHub link to the drop folder>, notes: <one line on anything marked ⚠️>, steps: {}}`. If the tool isn't available, say so in the summary.
 10. **Hand over.** Commit straight to `main` with the message "Draft issue #N: <title>" and push. Drafts are safe on main: they are not listed on the site, only visible at the unlinked, non-indexed /preview/<slug> page, so Lynn can review them there. Never set `status: published` yourself.
 
 ## What Lynn does each week
 1. Open the preview from the Content Studio dashboard and review it (edit the article on GitHub, or ask Claude for changes).
-2. Make the guide PDF in Canva, upload it to Flodesk, create the segment and the workflow (see README).
-3. Film the reel from the script, post it, and paste the reel links into the post's front matter.
-4. Ask Claude to publish it (or change `status: draft` to `status: published` on GitHub). Netlify publishes the post automatically.
-5. Build the email in Flodesk from `email.md` and schedule it.
-6. Set the comment keyword in ManyChat (or reply by hand) with the DM text.
+2. Film the reel from the script, post it, and paste the reel links into the post's front matter.
+3. Ask Claude to publish it (or change `status: draft` to `status: published` on GitHub). Netlify publishes the post automatically.
+4. Build the email in Flodesk from `email.md` and schedule it.
+5. Set the comment keyword in ManyChat (or reply by hand) with the DM text.
 
 ## Topic bank
 - Find where your business leaks customers: a 10-minute self-audit with AI

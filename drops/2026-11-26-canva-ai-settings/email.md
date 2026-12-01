@@ -42,15 +42,6 @@ Link: https://shetalksbusiness.co/newsletter/canva-ai-settings
 
 ## Block 5: Text
 
-I also made a free one-page checklist: where every AI setting lives, what I'd switch on or off for a brand, and a short AI policy you can copy for your team.
-
-## Block 6: Button
-
-Label: Get the free checklist
-Link: https://shetalksbusiness.co/newsletter/canva-ai-settings#guide
-
-## Block 7: Text
-
 Your turn: open your Canva account today and check Your account → AI personalization. Then hit reply and tell me: is your business all in on AI, or keeping it at arm's length? I read every email.
 
 Lynn

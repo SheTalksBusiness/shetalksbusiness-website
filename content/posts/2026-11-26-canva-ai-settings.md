@@ -5,14 +5,6 @@ date: 2026-11-26
 issue: 2
 description: Canva added settings to show less AI-generated content and to turn AI features off. Here is what they do, where to find them, and what I would set for a brand.
 dek: Canva added two new AI settings. One cleans up your search results, the other switches AI features off completely. Here is what each one does, where to find it, and how I would set it up for a business.
-guide_title: The Canva AI settings checklist
-guide_segment: canva-ai-checklist
-guide_pitch: A one-page checklist to set up Canva's AI settings for your business, plus the questions to ask before your team uses AI on brand work.
-guide_points:
-  - Where every AI setting lives, for solo accounts and teams
-  - What I would switch on or off for a brand, and why
-  - 5 rules for using AI on brand work without losing your look
-  - A short AI policy you can copy for your team
 reel_instagram:
 reel_tiktok:
 status: draft
@@ -74,8 +66,6 @@ And write those rules down. It doesn't need to be a document nobody reads. Five 
 4. Check every AI text for facts, prices and names before it goes out.
 5. When in doubt, ask [name] before publishing.
 ```
-
-<!--guide-->
 
 ## Want me to write your rules for you?
 

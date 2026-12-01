@@ -41,19 +41,10 @@ INTERIOR DESIGNER: Hi, it's [name] at [studio]. Sorry I missed your call, I'm wi
 
 ## Block 4: Button
 
-Label: Read the full issue (and get the AI prompt)
+Label: Read the full issue
 Link: https://shetalksbusiness.co/newsletter/missed-call-text-back
 
 ## Block 5: Text
-
-I also made a free kit: 9 ready-to-use text-back messages for opening hours, after hours and fully booked days, plus a one-page setup checklist for whichever phone system you use.
-
-## Block 6: Button
-
-Label: Get the free text-back kit
-Link: https://shetalksbusiness.co/newsletter/missed-call-text-back#guide
-
-## Block 7: Text
 
 Your turn: ring your own business number from another phone and don't answer it. What happens? If the answer is "nothing", write your first text-back message and hit reply to send it to me. I'll tell you what I'd change.
 

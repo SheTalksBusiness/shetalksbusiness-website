@@ -11,7 +11,7 @@ Comment keyword: MISSED
 | 9-14s | Screen recording: a missed call, then a text arriving on the caller's phone seconds later | "So set up a missed-call text-back. When you can't pick up, your phone texts them for you. In seconds." | Missed-call text-back |
 | 14-26s | Close-up of the text message, each part highlighted as you say it | "A good one has four things. Who you are. Why you missed them. One question. And one next step, like your booking link." | Who · Why · Question · Next step |
 | 26-33s | You to camera | "Salon, builder, interior designer: it works for anyone who's busy doing the actual work." | Salons · Builders · Designers |
-| 33-40s | You to camera, smiling | "Comment MISSED and I'll send you my free kit with nine messages you can copy." | Comment MISSED 👇 |
+| 33-40s | You to camera, smiling | "Comment MISSED and I'll send you the full how-to, with the messages to copy." | Comment MISSED 👇 |
 | 40-43s | You to camera | "And if you'd rather I set it up for you, my link's in bio." | Built for you: link in bio |
 
 ## Shot list

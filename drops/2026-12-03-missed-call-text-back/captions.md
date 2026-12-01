@@ -1,7 +1,7 @@
 # Captions: Issue #3
 
 Status: DRAFT for Lynn's review
-Comment keyword: MISSED → DM with link to https://shetalksbusiness.co/newsletter/missed-call-text-back#guide
+Comment keyword: MISSED → DM with link to https://shetalksbusiness.co/newsletter/missed-call-text-back
 
 ## Instagram
 
@@ -20,7 +20,7 @@ How to set it up:
 → Or use a business phone app that has it built in
 → Test it with a friend, then reply to every text that same day
 
-💬 Comment MISSED and I'll send you my free kit: 9 copy-and-paste messages for salons, builders and interior designers + a setup checklist.
+💬 Comment MISSED and I'll send you the full how-to, with the messages to copy and the setup steps.
 
 Save this for your next admin day 📌
 
@@ -30,9 +30,9 @@ Rather have it built for you? Link in bio.
 
 ## TikTok
 
-Your missed calls are going to your competitors 📱 Here's the text your phone should send every time you can't pick up. Comment MISSED for my free message kit #smallbusiness #salonowner #businesstips #automation
+Your missed calls are going to your competitors 📱 Here's the text your phone should send every time you can't pick up. Comment MISSED for the full how-to#smallbusiness #salonowner #businesstips #automation
 
 ## DM reply (ManyChat or manual)
 
-Hi! 💛 Here's my missed-call text-back kit, with 9 messages you can copy and a setup checklist: https://shetalksbusiness.co/newsletter/missed-call-text-back#guide
-Pop your email in and the kit lands in your inbox. You'll also get one AI system for your business from me every week.
+Hi! 💛 Here's the full how-to, with everything you need to copy: https://shetalksbusiness.co/newsletter/missed-call-text-back
+Want one of these every week? There's a free sign-up for my newsletter at the end of the article.

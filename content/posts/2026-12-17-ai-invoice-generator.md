@@ -5,14 +5,6 @@ date: 2026-12-17
 issue: 5
 description: I asked Claude to build me a private invoice tool that numbers, saves and downloads my invoices. Here is exactly how to get one for your business.
 dek: Invoicing was the one bit of admin I never got efficient at. So I asked Claude to build me a private, branded invoice generator that remembers my invoice numbers and gives me a finished PDF. It took about ten minutes. Here is how to get your own, and the exact prompt to use.
-guide_title: The build-your-own invoice tool kit
-guide_segment: invoice-tool-kit
-guide_pitch: The full prompt I used, a checklist of what to have ready, what a UK invoice must include, and a 5-minute test so your new invoice tool is right before you send your first invoice.
-guide_points:
-  - The complete prompt to build your own invoice tool with Claude
-  - What to have ready before you start (10 details)
-  - What every UK invoice must include
-  - A 5-minute test before you send your first invoice
 reel_instagram:
 reel_tiktok:
 status: draft
@@ -90,8 +82,6 @@ What it should do:
 
 Store the invoices privately for me only, not in shared storage. Before you build it, ask me anything you need.
 ```
-
-<!--guide-->
 
 Claude may ask you a few questions first. Answer them, and it builds the tool. Your new invoice tool appears next to the chat, and you can open it again from your artifacts whenever you need it.
 

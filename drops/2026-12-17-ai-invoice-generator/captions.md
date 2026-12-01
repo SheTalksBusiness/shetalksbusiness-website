@@ -1,7 +1,7 @@
 # Captions: Issue #5
 
 Status: DRAFT for Lynn's review (reel script made separately by Lynn, so check these match your reel)
-Comment keyword: INVOICE → DM with link to https://shetalksbusiness.co/newsletter/ai-invoice-generator#guide
+Comment keyword: INVOICE → DM with link to https://shetalksbusiness.co/newsletter/ai-invoice-generator
 
 ## Instagram
 
@@ -18,7 +18,7 @@ No code. Just one prompt and your business details.
 
 Good to know: you need a paid Claude plan for it to save your invoices.
 
-💬 Comment INVOICE and I'll send you my free kit: the exact prompt, what to have ready, and what every UK invoice must include.
+💬 Comment INVOICE and I'll send you the full how-to, with the exact prompt I used and what to have ready.
 
 Save this for your next admin day 📌
 
@@ -32,5 +32,5 @@ I asked AI to build me my own invoice tool, and it took ten minutes 🧾 Comment
 
 ## DM reply (ManyChat or manual)
 
-Hi! 💛 Here's my invoice tool kit, with the exact prompt I used and a checklist so yours is right first time: https://shetalksbusiness.co/newsletter/ai-invoice-generator#guide
-Pop your email in and the kit lands in your inbox. You'll also get one AI system for your business from me every week.
+Hi! 💛 Here's the full how-to, with everything you need to copy: https://shetalksbusiness.co/newsletter/ai-invoice-generator
+Want one of these every week? There's a free sign-up for my newsletter at the end of the article.

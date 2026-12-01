@@ -5,14 +5,6 @@ date: 2026-12-03
 issue: 3
 description: When you miss a call, a new client often rings the next business on the list. A missed-call text-back replies for you in seconds. Here is how to set it up.
 dek: You can't answer the phone mid-colour, on a ladder or in a client meeting. A missed-call text-back replies for you within seconds, so the caller waits for you instead of ringing the next business. Here is how it works, the messages I use, and the simplest way to set it up.
-guide_title: The missed-call text-back kit
-guide_segment: missed-call-kit
-guide_pitch: Ready-to-use text-back messages for salons, builders and interior designers, plus a one-page setup checklist so your phone replies for you this week.
-guide_points:
-  - 9 copy-and-paste messages for open hours, after hours and busy days
-  - The 4 things every text-back message needs
-  - A setup checklist, whichever phone system you use
-  - What to do after the text goes out, so the lead turns into a booking
 reel_instagram:
 reel_tiktok:
 status: draft
@@ -80,8 +72,6 @@ BUILDER: Hi, [name] from [business] here. I'm on site so couldn't pick up. What'
 
 INTERIOR DESIGNER: Hi, it's [name] at [studio]. Sorry I missed your call, I'm with a client. Tell me a little about your project, or book a call here: [link]
 ```
-
-<!--guide-->
 
 Want messages that sound exactly like you? Paste this into ChatGPT or Claude:
 

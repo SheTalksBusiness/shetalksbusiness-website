@@ -97,6 +97,15 @@ def guide_box(p):
     </aside>'''
 
 
+def newsletter_ps():
+    form = signup_form('newsletter', 'Sign me up',
+                       success="You're in! Look out for The Resource Room in your inbox.")
+    return f'''<aside aria-label="Newsletter signup" style="border-top: 1px solid #24242426; padding-top: 32px; margin: 48px 0 0; display: flex; flex-direction: column; gap: 16px;">
+      <p style="margin: 0; font-size: 18px; line-height: 1.6;"><strong>P.S.</strong> If you want to receive AI hacks like this in your inbox every week, sign up here. It's free.</p>
+      {form}
+    </aside>'''
+
+
 def reel_links(p):
     links = [(k, p.get(f'reel_{k}')) for k in ('instagram', 'tiktok', 'youtube')]
     links = [(k, u) for k, u in links if u]
@@ -129,6 +138,9 @@ def post_page(p, head, tail, others):
     if '<!--guide-->' in p['body']:
         body_html = body_html.replace('<p>&lt;!--guide--&gt;</p>', box)
         box = ''
+    if not p.get('guide_title'):
+        # no separate guide: end the article with a P.S. newsletter signup instead
+        box = newsletter_ps()
     more = ''.join(card(o) for o in others[:2])
     more_sec = f'''<section aria-label="More issues" style="background: #ffffff; border-top: 1px solid #24242426;">
   <div style="{WRAP} display: flex; flex-direction: column; gap: 48px;">

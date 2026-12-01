@@ -11,7 +11,7 @@ Comment keyword: QUOTE
 | 9-15s | You to camera | "So don't rely on remembering. Set up three follow-ups that send themselves." | 3 follow-ups. On autopilot. |
 | 15-27s | Screen: the three messages appearing one by one with a day label | "Day three: did my quote come through? Day seven: a photo of a similar project. Day twenty-one: my last nudge, just reply 'later' if now's not the time." | Day 3 · Day 7 · Day 21 |
 | 27-33s | Screen recording: quote reminder setting in a quoting tool, or Schedule send in Gmail | "Most quoting tools have this built in. No tool? Schedule them in your email when you send the quote." | Built in, or schedule send |
-| 33-40s | You to camera, smiling | "Comment QUOTE and I'll send you my free kit with nine messages you can copy." | Comment QUOTE 👇 |
+| 33-40s | You to camera, smiling | "Comment QUOTE and I'll send you the full how-to, with the messages to copy." | Comment QUOTE 👇 |
 | 40-43s | You to camera | "And if you'd rather I set it up for you, my link's in bio." | Built for you: link in bio |
 
 ## Shot list
