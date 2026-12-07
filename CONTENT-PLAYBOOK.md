@@ -45,7 +45,6 @@ Show what the system does in real life (a salon, an interior designer, a builder
 5. Set the comment keyword in ManyChat (or reply by hand) with the DM text.
 
 ## Topic bank
-- Find where your business leaks customers: a 10-minute self-audit with AI
 - Get more Google reviews on autopilot (and reply to them with AI)
 - An AI assistant that answers questions and books appointments on your website
 - Win back past clients with one automated message
