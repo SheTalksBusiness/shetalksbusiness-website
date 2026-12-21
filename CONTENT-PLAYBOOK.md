@@ -45,7 +45,6 @@ Show what the system does in real life (a salon, an interior designer, a builder
 5. Set the comment keyword in ManyChat (or reply by hand) with the DM text.
 
 ## Topic bank
-- An AI assistant that answers questions and books appointments on your website
 - Win back past clients with one automated message
 - Cut no-shows with smart reminders
 - What a website that books actually needs (checklist)
