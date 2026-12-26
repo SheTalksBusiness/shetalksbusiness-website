@@ -2,22 +2,27 @@
 
 This is the instruction file for the weekly content agent (and for Lynn). Every week one topic becomes:
 a blog post on the site, a Flodesk newsletter, a reel script for Instagram and TikTok, and captions. There is no separate free guide for now: everything goes in the article itself.
-**Every piece has two jobs: get people to sign up for the newsletter (The Resource Room), and show that Lynn knows AI for marketing and sales so business owners hire her.**
+**Every piece has two jobs: get people to sign up for the newsletter (The Resource Room), and show that Lynn makes AI design super simple, so readers buy her guide and brands want to work with her.**
 
 ## Who we write for
-Owners and marketers of service businesses and (luxury) brands: beauty, hair & skin, interior design, real estate, home services & construction, hospitality. Busy, not technical, care about more clients and less admin. Not developers.
+Creatives, content creators and small business owners who make their own content, often in Canva, plus marketers at brands. Mostly beginners with AI. Busy, not technical, want on-brand content without spending hours on it. Not developers.
 
 ## Positioning
-Lynn builds AI systems that fix where a business leaks customers: websites that book, online booking and AI assistants, missed-call text-back, automatic follow-up, review requests, marketing automation. Each issue teaches one of these systems (or one part of it) so readers can try it themselves.
-End every article and reel script with a soft line that she builds this for businesses ("Rather have this built for you? Tell me about your business: shetalksbusiness.co/contact"). One line only; the main CTA stays the newsletter.
-Show what the system does in real life (a salon, an interior designer, a builder), not abstract theory. Never invent statistics or client results; if a number is useful, find a real source and cite it in sources.md, or leave it out.
+"I make AI design super simple." Every topic matches what Lynn posts on Instagram and TikTok, and fits one of these four pillars:
+1. **Content with Claude:** carousels, posts, captions, emails and planning a month of content.
+2. **AI visuals:** product photos, campaign shoots, consistent models, image and video prompts.
+3. **Brand and design:** brand files, teaching AI your style, websites, presentations, client documents.
+4. **My workflow:** what Lynn uses in her own business, Claude vs Canva, ManyChat, small tools she built.
+Not our topics any more: missed calls, booking systems, Google reviews, quote follow-up, "customer leaks". Older drafts about those are in `content/archive/` and are not published.
+End every article with two short lines: the full setup is in her guide On-Brand with AI (https://stan.store/SheTalksBusiness/p/onbrand-with-ai-presale), and brands can hire her to set it up (/work-with-me#top). The main CTA stays the newsletter. Never mention a guide price in an article: it changes.
+Show it on a real post, photo or brand, not in abstract theory. Her demo brands (replyfield, Margaux Vale, Sotto, Vera, Manger, Arvelle) are fictional: always say so. Never invent statistics or client results; if a number is useful, find a real source and cite it in sources.md, or leave it out.
 
 ## Voice
 - Lynn, first person, warm and direct. Short sentences. British spelling (colour, centre).
 - Show the "how": exact steps, exact prompts. No theory, no hype words ("game-changer", "unlock", "revolutionise").
 - No em dashes. Use commas, colons or full stops.
 - Never promote C-School.
-- Fact-check every AI tool feature, name and price live before writing it. If something can't be verified, mark it with ⚠️ in the draft for Lynn to check. Prefer tool-agnostic advice.
+- Fact-check every AI tool feature, name and price live before writing it. If something can't be verified, leave it out of the article and put it with a ⚠️ in sources.md for Lynn to check. Never put a ⚠️ or a note to Lynn in the article itself. Prefer tool-agnostic advice.
 
 ## Weekly steps (for the agent)
 1. **Topic.** First check Lynn's Content Studio dashboard (https://claude.ai/artifact/7jkC2BujNwUYGWyBP9LMge) with the ArtifactData tool: `list` the `ideas` collection and take the oldest idea with `status: "new"` (urgent ones first). Use its title, link and notes as the brief; if `format` is `reel`, only write reel-script.md and captions.md. If the dashboard can't be reached or has no new ideas, read `NEXT-TOPIC.md`; if that's empty too, pick the next unused topic from the topic bank below. Say in your summary where the topic came from. Remove a used bank topic from the bank, and reset `NEXT-TOPIC.md` to an empty `Topic:` line if you used it.
@@ -45,10 +50,13 @@ Show what the system does in real life (a salon, an interior designer, a builder
 5. Set the comment keyword in ManyChat (or reply by hand) with the DM text.
 
 ## Topic bank
-- Win back past clients with one automated message
-- Cut no-shows with smart reminders
-- What a website that books actually needs (checklist)
-- Turn one client project into a month of content with AI
-- Write all your client emails in your brand voice with AI
-- Luxury brand voice: make automated messages feel personal
-- AI product and portfolio photos for service businesses
+- 5 ways to animate your carousels with Claude (tease the prompts, full set via the MOTION comment keyword)
+- One product photo, six campaign scenes: AI product shots that look like one shoot
+- Claude vs Canva: which one do you actually need?
+- Keep the same AI model in every photo
+- One brand file: website, app and emails that match
+- Write captions with AI that still sound like you
+- From client sketch to finished visuals with Claude
+- Let Claude design your proposals and presentations
+- How I let Claude build my ManyChat DMs
+- Why AI designs look generic, and how to fix it

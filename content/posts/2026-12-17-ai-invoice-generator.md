@@ -30,7 +30,7 @@ It's private to my Claude account. Nobody else can see my invoices unless I choo
 
 ## Before you start: what you need
 
-A quick, honest note first, because I checked. To build a tool like this in Claude, you need a paid Claude plan (Pro or above). The free plan can create artifacts, which is what Claude calls these little apps, but it can't save data between visits. And without saving, your tool can't remember invoice numbers or keep a history. ⚠️ Plans change, so check the current list on Claude's help pages before you start.
+A quick, honest note first, because I checked. To build a tool like this in Claude, you need a paid Claude plan (Pro or above). The free plan can create artifacts, which is what Claude calls these little apps, but it can't save data between visits. And without saving, your tool can't remember invoice numbers or keep a history.
 
 If you already pay for Claude, there's nothing extra to buy.
 

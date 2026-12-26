@@ -62,6 +62,8 @@ def load_posts(drafts=False):
         published = meta.get('status', 'published') == 'published'
         if published == drafts:
             continue
+        if published and '\u26a0' in body:
+            print(f'NOTE: {os.path.basename(f)} is published but still has a warning sign in it')
         meta['body'] = body
         meta['slug'] = meta.get('slug') or os.path.basename(f)[:-3].split('-', 3)[-1]
         meta['minutes'] = read_minutes(body)

@@ -135,7 +135,7 @@ a{color:#242424}a:hover{color:#7a715f}
 <ul><li><strong>A simple form:</strong> client, what the invoice is for, a description and the price.</li><li><strong>A VAT switch:</strong> on or off, depending on whether you charge it.</li><li><strong>A live preview</strong> that looks like a proper invoice, in my brand colours and fonts.</li><li><strong>Automatic numbering:</strong> one button gives the invoice the next number and saves it, so I never duplicate one.</li><li><strong>Download as PDF</strong>, ready to email.</li><li><strong>A history list</strong>, so I can download any past invoice again whenever I need it.</li></ul>
 <p>It's private to my Claude account. Nobody else can see my invoices unless I choose to share the link, and I won't.</p>
 <h2>Before you start: what you need</h2>
-<p>A quick, honest note first, because I checked. To build a tool like this in Claude, you need a paid Claude plan (Pro or above). The free plan can create artifacts, which is what Claude calls these little apps, but it can't save data between visits. And without saving, your tool can't remember invoice numbers or keep a history. ⚠️ Plans change, so check the current list on Claude's help pages before you start.</p>
+<p>A quick, honest note first, because I checked. To build a tool like this in Claude, you need a paid Claude plan (Pro or above). The free plan can create artifacts, which is what Claude calls these little apps, but it can't save data between visits. And without saving, your tool can't remember invoice numbers or keep a history.</p>
 <p>If you already pay for Claude, there's nothing extra to buy.</p>
 <h2>How to build your own in 5 steps</h2>
 <h3>1. Gather your details</h3>
@@ -145,7 +145,7 @@ a{color:#242424}a:hover{color:#7a715f}
 <p>In Claude, go to Settings and make sure <strong>"Create and edit files"</strong> is switched on. Claude needs this to build artifacts.</p>
 <h3>3. Paste in the prompt</h3>
 <p>Open a new conversation and paste this in, with your details filled in:</p>
-<pre id="p1"><code>Please build me a private invoice generator as an artifact, for my business only.
+<pre id="p7"><code>Please build me a private invoice generator as an artifact, for my business only.
 
 My details:
 - Business name and address: [your details]
@@ -165,7 +165,7 @@ What it should do:
 5. A button to download the invoice as a PDF.
 6. A history list of saved invoices that I can open and download again.
 
-Store the invoices privately for me only, not in shared storage. Before you build it, ask me anything you need.</code></pre><button type="button" class="copy-btn" data-copy="p1">Copy prompt</button>
+Store the invoices privately for me only, not in shared storage. Before you build it, ask me anything you need.</code></pre><button type="button" class="copy-btn" data-copy="p7">Copy prompt</button>
 <p>Claude may ask you a few questions first. Answer them, and it builds the tool. Your new invoice tool appears next to the chat, and you can open it again from your artifacts whenever you need it.</p>
 <h3>4. Check it's legally right</h3>
 <p>An AI can make a beautiful invoice that's missing something important. In the UK, GOV.UK says every invoice needs a unique invoice number, your business name, address and contact details, the client's name and address, a clear description of what you're charging for, the date the work was done, the invoice date, the amount, VAT if it applies, and the total owed. Sole traders also need their own name on it. If you're VAT registered, there are extra rules for VAT invoices, so check HMRC's guidance. Outside the UK, check your own country's rules or ask your accountant.</p>
@@ -203,7 +203,7 @@ Store the invoices privately for me only, not in shared storage. Before you buil
 <section aria-label="More issues" style="background: #ffffff; border-top: 1px solid #24242426;">
   <div style="max-width: 1240px; margin: 0 auto; padding: 112px clamp(24px, 6vw, 96px); display: flex; flex-direction: column; gap: 48px;">
     <h2 style="margin: 0; font-family: 'Editors Note', Georgia, serif; font-weight: 300; font-size: clamp(40px, 4.6vw, 62px); line-height: 1.06;">Keep <em>reading.</em></h2>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px;"><a class="issue-card" href="/newsletter/the-10-step-image-prompt#top"><span class="issue-meta">Issue 1 · 19 November 2026</span><h3>The 10-step order I use for every AI image prompt</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #242424b3;">Most AI images look generic because the prompt is in the wrong order. Here is the exact build order I use, with prompts to copy.</p><span style="font-size: 13px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;">Read the issue →</span></a></div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px;"><a class="issue-card" href="/newsletter/plan-a-month-of-content#top"><span class="issue-meta">Issue 8 · 24 December 2026</span><h3>Plan a month of content with one prompt</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #242424b3;">The prompt I use to plan a full month of Instagram content with Claude, and how I turn that plan into finished posts.</p><span style="font-size: 13px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;">Read the issue →</span></a><a class="issue-card" href="/newsletter/how-claude-makes-my-content#top"><span class="issue-meta">Issue 7 · 21 December 2026</span><h3>How Claude makes my content, in 3 steps</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #242424b3;">The three steps I use to get on-brand posts from Claude, plus the prompts I type.</p><span style="font-size: 13px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;">Read the issue →</span></a></div>
   </div>
 </section>
 <!-- FOOTER -->
