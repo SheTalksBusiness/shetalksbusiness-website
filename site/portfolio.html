@@ -109,11 +109,11 @@ a{color:#242424}a:hover{color:#7a715f}
     <button type="button" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#242424" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M3 7h18"/><path class="l2" d="M3 12h18"/><path class="l3" d="M3 17h18"/></svg></button>
     <nav id="main-nav" class="mainnav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase;">
       <a class="navlink" href="/#top" style="color: #242424;">Home</a>
-      <a class="navlink" href="/work-with-me#top" style="color: #242424;">Services</a>
-      <a class="navlink" href="/about#top" style="color: #242424;">About</a>
+      <a class="navlink" href="/resources#top" style="color: #242424;">Resources</a>
       <a class="navlink" href="/newsletter/#top" style="color: #242424;">Newsletter</a>
-      <a class="navlink" href="/contact#top" style="color: #242424;">Contact</a>
-      <a class="btn-dark" href="/contact#top" style="background: #242424; color: #ffffff; text-decoration: none; padding: 14px 22px; border-radius: 2px; letter-spacing: 0.14em;">Let's talk</a>
+      <a class="navlink" href="/work-with-me#top" style="color: #242424;">Work with me</a>
+      <a class="navlink" href="/about#top" style="color: #242424;">About</a>
+      <a class="btn-dark" href="/newsletter/#top" style="background: #242424; color: #ffffff; text-decoration: none; padding: 14px 22px; border-radius: 2px; letter-spacing: 0.14em;">Join for free</a>
     </nav>
   </div>
 </header>
@@ -179,16 +179,16 @@ a{color:#242424}a:hover{color:#7a715f}
     <div style="display: flex; flex-wrap: wrap; gap: 40px 64px; justify-content: space-between;">
       <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 20px; max-width: 380px;">
         <img loading="lazy" decoding="async" src="/assets/3e8149d1efce08ff4f640f6af702444c.png" alt="She Talks Business" style="height: 24px; width: auto; align-self: flex-start; filter: invert(1);">
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #ffffffcc;">AI systems that bring service businesses and luxury brands more clients: websites, bookings, follow-up and reviews on autopilot. Plus a free weekly newsletter on AI for marketing. Based in the Netherlands, working globally.</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #ffffffcc;">AI design, made super simple. Free prompts, guides and a weekly newsletter for creatives and business owners, plus partnerships and AI content setups for brands. Based in the Netherlands, working globally.</p>
       </div>
       <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 40px 72px; font-size: 15px;">
         <div style="display: flex; flex-direction: column; gap: 12px;">
           <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #b9cfeb;">Pages</span>
-          <a href="/#top">Home</a><a href="/about#top">About</a><a href="/newsletter/#top">Newsletter</a><a href="/work-with-me#top">Services</a><a href="/portfolio#top">Portfolio</a><a href="/for-designers#top">For designers</a><a href="/partnerships#top">Partnerships</a><a href="/contact#top">Contact</a>
+          <a href="/#top">Home</a><a href="/resources#top">Resources</a><a href="/newsletter/#top">Newsletter</a><a href="/work-with-me#top">Work with me</a><a href="/partnerships#top">Brand partnerships</a><a href="/about#top">About</a><a href="/contact#top">Contact</a>
         </div>
         <div style="display: flex; flex-direction: column; gap: 12px;">
           <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #b9cfeb;">Offers</span>
-          <a href="https://stan.store/SheTalksBusiness/p/canva-marketing-vault">Canva Marketing Vault</a><a href="https://www.skool.com/soughtafterstudio/about">Sought After Studio</a><a href="/newsletter/#top">The Resource Room</a><a href="/work-with-me#top">For organisations</a>
+          <a href="https://stan.store/SheTalksBusiness/p/onbrand-with-ai-presale">On-Brand with AI</a><a href="https://www.skool.com/soughtafterstudio/about">Sought After Studio</a><a href="/for-designers#top">For Canva designers</a><a href="/portfolio#top">Canva portfolio</a>
         </div>
         <div style="display: flex; flex-direction: column; gap: 12px;">
           <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #b9cfeb;">Follow</span>
@@ -348,7 +348,7 @@ a{color:#242424}a:hover{color:#7a715f}
       var v=(email.value||'').trim();
       if(!OK.test(v)){ msg.textContent='Please enter a valid email address.'; email.focus(); return; }
       var hp=f.querySelector('.nl-hp');
-      function done(){ f.classList.add('nl-done'); msg.textContent=f.getAttribute('data-success')||"You're in! Check your inbox, your first email is on its way."; }
+      function done(){ f.classList.add('nl-done'); if(!f.querySelector('.nl-next')){ var n=document.createElement('p'); n.className='nl-next'; n.style.cssText='flex:1 1 100%;margin:0;font-size:16px;line-height:1.5;text-align:left'; n.innerHTML='Want to start today? <a href="https://stan.store/SheTalksBusiness/p/onbrand-with-ai-presale" style="color:inherit">Copy my setup: On-Brand with AI</a>'; f.appendChild(n); } msg.textContent=f.getAttribute('data-success')||"You're in! Check your inbox, your first email is on its way."; }
       if((hp && hp.value) || Date.now()-started<1500){ done(); return; }
       btn.disabled=true; msg.textContent='';
       fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:v,segment:f.getAttribute('data-segment')||'newsletter',source:location.pathname,website:hp?hp.value:'',t:Date.now()-started})})

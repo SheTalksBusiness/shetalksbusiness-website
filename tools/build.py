@@ -4,6 +4,7 @@ Reads content/posts/*.md and writes:
   site/newsletter/<slug>.html   one page per published issue
   site/newsletter/index.html    the newsletter page with the full archive (/newsletter/)
   site/index.html               the 3 latest issues between <!--LATEST:START--> and <!--LATEST:END-->
+  site/resources.html           all issues between <!--ALL:START--> and <!--ALL:END-->
   site/sitemap.xml              issue URLs between <!--POSTS:START--> and <!--POSTS:END-->
 
 Run from the repo root:  python3 tools/build.py
@@ -178,7 +179,7 @@ def post_page(p, head, tail, others):
   <div style="max-width: 900px; margin: 0 auto; padding: 112px clamp(24px, 6vw, 96px); display: flex; flex-direction: column; gap: 24px; align-items: center; text-align: center;">
     <p style="{EYEBROW} color: #b9cfeb;">Free · every week</p>
     <h2 style="margin: 0; font-family: 'Editors Note', Georgia, serif; font-weight: 300; font-size: clamp(40px, 5vw, 64px); line-height: 1.06;">Get the next issue <em>in your inbox.</em></h2>
-    <p style="margin: 0; max-width: 540px; font-size: 18px; line-height: 1.6; color: #ffffffcc;">One AI system for marketing and sales every week: what it does, the tools, the prompts and the exact steps.</p>
+    <p style="margin: 0; max-width: 540px; font-size: 18px; line-height: 1.6; color: #ffffffcc;">One AI workflow every week: the tools, the prompts to copy and the exact steps.</p>
     <div style="width: 100%; max-width: 540px; display: flex; flex-direction: column; gap: 10px; align-items: center;">{signup_form('newsletter', 'Join for free', dark=True)}</div>
   </div>
 </section>
@@ -188,15 +189,15 @@ def post_page(p, head, tail, others):
 
 
 def newsletter_page(posts, head, tail):
-    h = set_meta(head, 'The Resource Room: Free Weekly AI Marketing Newsletter | She Talks Business',
-                 'One AI system for marketing and sales every week, explained step by step, with the prompts to copy and the exact steps. Join 20,000+ business owners and marketers.',
+    h = set_meta(head, 'The Resource Room: Free Weekly AI Newsletter | She Talks Business',
+                 'One AI workflow every week, explained step by step, with the prompts to copy. Join 20,000+ creatives and business owners.',
                  '/newsletter/')
     cards = '\n'.join(card(p) for p in posts) or (
         '<p style="margin: 0; font-size: 18px; color: #242424b3;">The first issue is on its way. Sign up above so you don\'t miss it.</p>')
     items = [
-        ('01', 'One system, step by step', 'Every week I take one AI system for marketing or sales and show you exactly how it works, from the first prompt to the finished setup.'),
-        ('02', 'Prompts to copy', 'No theory. The exact prompts I use for clients, ready to paste into ChatGPT or Claude.'),
-        ('03', 'Real examples', 'Each system shown working in a real kind of business: a salon, an interior designer, a builder. Everything you need is in the issue itself.'),
+        ('01', 'One workflow, step by step', 'I pick one thing AI can take off your plate and show you exactly how, from the first prompt to the finished result.'),
+        ('02', 'Prompts to copy', 'No theory. The exact prompts I use myself, ready to paste into ChatGPT or Claude.'),
+        ('03', 'Real examples', 'You see what it looks like in a real business, starting with mine. Everything you need is in the issue itself.'),
     ]
     what = ''.join(f'''<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid #242424;">
         <p style="margin: 0; font-family: 'Editors Note', Georgia, serif; font-style: italic; font-weight: 300; font-size: 28px; color: #7a715f;">{n}</p>
@@ -208,7 +209,7 @@ def newsletter_page(posts, head, tail):
     <div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px;">
       <p style="{EYEBROW}">Free weekly newsletter</p>
       <h1 style="margin: 0; font-family: 'Editors Note', Georgia, serif; font-weight: 300; font-size: clamp(52px, 6.4vw, 92px); line-height: 1.02;">The Resource <em>Room.</em></h1>
-      <p style="margin: 0; max-width: 560px; font-size: 19px; line-height: 1.6; color: #242424b3;">Every week I break down one AI system that helps a business get more clients: answering leads, booking, follow-up, reviews, content. You get the tools, the prompts and the exact steps. Build it yourself, or hand it to me.</p>
+      <p style="margin: 0; max-width: 560px; font-size: 19px; line-height: 1.6; color: #242424b3;">Every week I show you one way to let AI do the work in your business: your content, your visuals, your marketing, your admin. You get the tools, the prompts and the exact steps.</p>
       <div style="display: flex; flex-direction: column; gap: 10px;">
         {signup_form('newsletter', 'Get the free newsletter', note=False)}
         <p class="nl-note">Join 20,000+ readers. Free, every week. Unsubscribe anytime. <a href="/privacy#top">Privacy</a></p>
@@ -282,6 +283,12 @@ def main():
         '<p style="margin: 0; font-size: 18px; color: #242424b3;">The first issue is on its way. Sign up so you don\'t miss it.</p>')
     t = replace_between(t, '<!--LATEST:START-->', '<!--LATEST:END-->', latest)
     open(idx, 'w', encoding='utf-8').write(t)
+
+    # Resources page: every published article
+    rp = os.path.join(SITE, 'resources.html')
+    t = open(rp, encoding='utf-8').read()
+    t = replace_between(t, '<!--ALL:START-->', '<!--ALL:END-->', '\n'.join(card(p) for p in posts))
+    open(rp, 'w', encoding='utf-8').write(t)
 
     sm = os.path.join(SITE, 'sitemap.xml')
     s = open(sm).read()
